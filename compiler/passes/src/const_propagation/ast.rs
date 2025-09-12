@@ -306,7 +306,7 @@ impl AstReconstructor for ConstPropagationVisitor<'_> {
             *element = new_element;
         });
         if values.len() == input.elements.len() {
-            (input.into(), Some(Value::make_array(values.into_iter())))
+            (input.into(), Some(Value::make_array(values)))
         } else {
             (input.into(), None)
         }
